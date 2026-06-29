@@ -8,7 +8,7 @@ class Employees {
     int accNumber;
     String eName;
     String address;
-    static String Bank = "SBI";
+    static String Bank = "SBI-Bank";
 
     
     Employees(int accno, String name, String addr) {
